@@ -1,25 +1,20 @@
 name: catalogo_virtual
-description: Aplicación móvil para examen de Desarrollo de Software II
-
+description: Catalogo virtual examen - Desarrollo de Software II
 publish_to: 'none'
-
 version: 1.0.0+1
 
 environment:
-  sdk: '>=3.0.0 <4.0.0'
+  sdk: ">=2.19.0 <3.0.0"
 
 dependencies:
   flutter:
     sdk: flutter
-  cupertino_icons: ^1.0.2
-
-dev_dependencies:
-  flutter_test:
-    sdk: flutter
-  flutter_lints: ^3.0.0
-
+  
 flutter:
   uses-material-design: true
+
   assets:
-    - assets/images/
-    - assets/texts/
+    - assets/images/damas.jpg
+    - assets/images/caballeros.jpg
+    - assets/descriptions/damas_desc.txt
+    - assets/descriptions/caballeros_desc.txt

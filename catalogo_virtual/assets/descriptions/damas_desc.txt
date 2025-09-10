@@ -1,0 +1,5 @@
+Nombre: Vestido Rosa Floral
+Descripción: Elegante vestido para dama, 100% algodón. Ideal para ocasiones formales y casuales. Tallas: S, M, L.
+Precio: S/. 120.00
+Material: Algodón
+Color: Rosa
